@@ -7,6 +7,12 @@ body {
   padding: 24px;
 }
 
+#aviso {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
 #lista {
   display: flex;
   flex-wrap: wrap;
